@@ -1,109 +1,129 @@
-### Hi there 👋
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?duration=3000&color=2ED573&width=1000&lines=-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+)](https://git.io/typing-svg)
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=32&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B%2C+I'm+Ravindu+Dinushan;IJSE-+%F0%9F%91%8B%2C+Institute+of+Software+Engineering;)](https://git.io/typing-svg)
-<h3 align="center"><b><i>Full Stack Developer from Sri Lanka</i></b></h3>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Computer+Science+Student;Competitive+Programmer;IJSE+GDSE+Student;Java%20|%20Algorithms%20|%20OOP%20;Specialist%20on%20Codeforcus;Always%20learning%20new%20things&center=true&width=500&height=50"></a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05070b,50:064e3b,100:10b981&height=210&section=header&text=Ravindu%20Dinushan&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%26%20Enterprise%20Systems%20Architect&descSize=17&descColor=a7f3d0&descAlignY=62&animation=fadeIn" alt="Ravindu Dinushan Banner" />
 </p>
-<br>
-<div align="center">
-  <img height="" src="https://github.com/ImanAdithya/ImanAdithya/assets/121780063/de0b1866-3b95-49e1-8608-cf435ce65b0f"  />
-</div>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ravindudinushan&label=Profile%20views&color=0e75b6&style=flat" alt="ravindudinushan" /> </p>
 
-- ## 👨‍🦰 About me :
-
-- 🏫 I Studied at `Devapathiraja National College`
-- 👨‍🎓 I'm`Studying` at IJSE-Institute of Software Engineering...
-- 🌱 I’m currently learning `Computer Science` and `Software Engineering`.
-- 📫 How to reach me **ravindudinushan9966@gmail.com**
-- 💻 I am a competitive programmer mainly at `Codeforces`.
-- 👨 Always `learning new things`
-- 👯 I’m looking to collaborate.
-- 🤔 I’m looking for help with Coding.
-- 🌱 Currently learning `Software Engineering`
-  <br>
-<div>
-
-#
-</div>
-
-## 𝐃𝐨𝐧𝐚𝐭𝐢𝐨𝐧
-
-***If you like what I do, maybe consider buying me a coffee*** 🥺 👇
-
-<a href="https://www.buymeacoffee.com/PiyumalNipuna60"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" style="height: 35px !important; width: 120px !important;"></a>
-
-***
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> Connect with me
-
-<p align="left">
-<a href="https://linkedin.com/in/ravindu dinushan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ravindu dinushan" height="30" width="40" /></a>
-<a href="https://web.facebook.com/profile.php?id=100010660606139" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ravindu dinushan" height="30" width="40" /></a>
-<a href="https://twitter.com/ravindudinushan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ravindudinushan" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/ravindudinushan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="ravindudinushan" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/ravindudinushan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="ravindudinushan" height="30" width="40" /></a>
-<a href="https://discord.gg/ravindudinushan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="ravindudinushan" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://ravindudinushan.github.io/My-Portfolio-V2">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=10B981&center=true&vCenter=true&width=760&lines=Software+Engineer+%40+D.J.+Group+of+Companies+(DJ+Trust);Full-Stack+Architect+%E2%80%A2+.NET+8+%7C+Node.js+%7C+NestJS+%7C+React;FinTech+%26+Banking+API+Integrations+(NDB+Bank+PLC);Explainable+AI+(XGBoost+%2F+SHAP)+%26+Offline-First+Flutter+Apps" alt="Typing SVG" />
+  </a>
 </p>
-<br>
 
-# 💻 Tech Stack:
-<div align="center">
-
-| Title | Icon |
-| ------ | ------ |
-| IDE's |  <img src="https://skillicons.dev/icons?i=idea,androidstudio,vscode,pycharm" /> |
-| App Development |  <img src="https://skillicons.dev/icons?i=dart,java" /> |
-| Front End | <img src="https://skillicons.dev/icons?i=html,bootstrap,css,tailwind,materialui,js,jquery,react,ts" /> |
-| Back End |  <img src="https://skillicons.dev/icons?i=hibernate,java,python,spring,nodejs,express,mysql,mongodb" /> |
-| UI Tools |  <img src="https://skillicons.dev/icons?i=figma,xd" /> |
-| Others |  <img src="https://skillicons.dev/icons?i=arduino,appwrite,firebase,discord,git,github,maven,postman,powershell,bash" /> |
-| favourite |  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,tailwind,materialui,js,jquery,ts,express,nodejs,mongodb" /> |
-                                                                
-</div>
-<br>
-<div align="center">
-
-<h3 align="center">
-  Profile 3D Contributions 🔰
-</h3>
-
-
-<img alt="Coding" width="900" src="https://github.com/NimeshPiyumantha/red-alpha/blob/main/github-contribution-grid-snake.svg">
+<p align="center">
+  <a href="https://ravindudinushan.github.io/My-Portfolio-V2" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Site-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ravindu-dinushan/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ravindudinushan9966@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ravindudinushan9966-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/94763801197" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="https://x.com/Ravindu9966" target="_blank">
+    <img src="https://img.shields.io/badge/X-@Ravindu9966-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ravindudinushan&label=Profile%20Views&color=059669&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
-## 🔥 Streak Stats
+### 👨‍💻 About Me
 
-![](https://github-profile-trophy.vercel.app/?username=ravindudinushan&theme=radical&no-frame=true&no-bg=false&margin-w=4)<br/>
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ravindudinushan&theme=monokai)
+Software Engineer with **2+ years of hands-on industry experience** delivering secure full-stack, enterprise, and FinTech applications end-to-end — from requirements and UI/UX through frontend, backend, and relational database architecture to production hosting on **Windows Server / IIS** and cloud infrastructure.
 
-![](https://github-readme-streak-stats.herokuapp.com?user=ravindudinushan&theme=soft-green)
-<br>
-<br>
+- 💼 **Currently:** Software Engineer at **D.J. Group of Companies (DJ Trust)** — owning full SDLC, enterprise portals, banking integrations, and production deployments.
+- 🚀 **Previously:** Associate Software Engineer & Intern Software Engineer at **INTELLEON** — building scalable full-stack financial and enterprise systems.
+- 🎓 **Education:** **BSc (Hons) Computing — Second Class Honours (2:1)** (*Wrexham University*) & **Graduate Diploma in Software Engineering (GDSE)** (*IJSE*).
+- 📊 **Track Record:** **50+ Projects Delivered** · **20+ Verified Certifications** (*Google, Meta, IBM, University of Moratuwa, IJSE*).
+- 📍 **Location:** Rathgama, Galle, Sri Lanka *(Open to On-site, Hybrid & Remote opportunities)*.
 
-   <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ravindudinushan&theme=tokyonight" />
-   
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ravindudinushan&theme=2077)
-   
-   [![Typing SVG](https://readme-typing-svg.herokuapp.com?duration=5000&color=2ED573&width=600&lines=-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+)](https://git.io/typing-svg)
+---
 
-   ***...Contact ME...*** 😥 <br>
-   
-   <p align="center">
+### 🏆 Featured Engineering Work
 
-![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)
-![Google](https://img.shields.io/badge/Google%20Meet-00897B?logo=google-meet&logoColor=white&style=for-the-badge)
-![Slack](https://img.shields.io/badge/Slack-4A154B?logo=slack&logoColor=white&style=for-the-badge)
-![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white&style=for-the-badge)
-![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge)
-![FaceBook](https://img.shields.io/badge/FaceBook-blue?logo=FaceBook&logoColor=white&style=for-the-badge)
+| System | Domain | Core Stack & Highlights |
+| :--- | :--- | :--- |
+| **Multi-Division WhatsApp Communication Portal** | Real-Time Messaging Gateway | `NestJS` `React` `Socket.IO` `Redis` `AWS S3` `Docker` — Self-hosted audited shared inbox unifying **20+ business units** & **8+ live sessions**. |
+| **TreasuryMate** | Institutional FinTech | `React` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `IIS` — Corporate treasury & fixed-income portfolio platform (T-Bills, T-Bonds, Debentures, FDs). |
+| **NDB Bank PLC Loan Receipting API** | Core Banking Integration | `C#` `.NET 8` `ASP.NET Web API` `JWT` `SQL Server` — Banking-grade REST integration bridge for loan receipting & facility validation. |
+| **AI Vehicle Loan Default Prediction** | Explainable Credit-Risk AI | `Python` `XGBoost` `SHAP` `SMOTE` `Flask` — End-to-end credit-risk scoring with transparent applicant risk-factor explanations. |
+| **Gold Pawning & Collateral System** | Banking & Compliance | `TypeScript` `React` `Node.js` `Prisma` `PostgreSQL` `JWT` — Central Bank-compliant valuation, credit risk, ledgers & auction recovery. |
+| **Smart Expense & Subscription Manager** | Offline-First Mobile | `Flutter` `Dart` `SQLite` — Zero-latency, 100% private mobile expense analytics & recurring liability tracker. |
 
-</p>
-<h4 align="center"><i>Thank you for coming my GitHub Profile 🤝 Have a wonderful day!</i></h4>
+> Explore all projects & case studies on my **[Live Portfolio →](https://ravindudinushan.github.io/My-Portfolio-V2#projects)**
+
+---
+
+### 🛠️ Tech Stack & Architecture
+
+<div align="center">
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cs,ts,js,java,py,dart" alt="Languages" /> |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,express,spring,flask,prisma,hibernate" alt="Backend" /> |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,tailwind,html,css,vite,bootstrap,flutter" alt="Frontend and Mobile" /> |
+| **Databases & Caching** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,sqlite" alt="Databases" /> |
+| **Cloud, DevOps & Tools** | <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman,vscode,idea" alt="DevOps and Tools" /> |
+
+</div>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+  <img src="https://img.shields.io/badge/ASP.NET%20MVC%20%2F%20Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Windows%20Server%20%2F%20IIS-0078D6?style=flat-square&logo=windows&logoColor=white" alt="IIS" />
+  <img src="https://img.shields.io/badge/Active%20Directory%20SSO-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Active Directory" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/React%20Native%20%2F%20Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="React Native" />
+  <img src="https://img.shields.io/badge/XGBoost%20%26%20SHAP-10B981?style=flat-square&logo=python&logoColor=white" alt="XGBoost & SHAP" />
+  <img src="https://img.shields.io/badge/Ollama%20%2F%20Local%20LLMs-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
 
+---
 
+### 🎖️ Certifications Highlights (20+)
+
+- **Google** — Cybersecurity Professional Certificate & Data Analytics Professional Certificate
+- **University of Moratuwa** — Python Programming & Front-End Web Development
+- **Meta** — React Basics, Front-End Development & Coding Interview Preparation
+- **IBM** — Front-End & Web Development, UI/UX Design & Software Engineering
+
+---
+
+### 📈 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ravindudinushan&theme=dark&hide_border=true&background=0D1117&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ravindudinushan&theme=github_dark" alt="GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ravindudinushan&theme=github_dark" alt="Most Commit Languages" />
+</p>
+
+<p align="center">
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ravindudinushan&theme=github_dark" alt="Profile Details" />
+</p>
+
+---
+
+### 📬 Let's Connect
+
+<p align="center">
+  <a href="https://ravindudinushan.github.io/My-Portfolio-V2" target="_blank"><img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ravindu-dinushan/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ravindudinushan9966@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://wa.me/94763801197" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://x.com/Ravindu9966" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://web.facebook.com/people/Ravindu-Dinushan/pfbid0A2QTtgYTDGJfQJADQtmtWWkiVYpXRSwVwbodBQGrMRDdN1QrtmHS9fBm7kE8tdDol/" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+</p>
+
+<p align="center">
+  <sub>Open to collaborating on enterprise software, FinTech integrations, and applied AI projects.</sub>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:064e3b,100:05070b&height=110&section=footer" alt="Footer Wave" />
+</p>
