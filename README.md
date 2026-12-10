@@ -1,10 +1,10 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05070b,50:064e3b,100:10b981&height=210&section=header&text=Ravindu%20Dinushan&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%26%20Enterprise%20Systems%20Architect&descSize=17&descColor=a7f3d0&descAlignY=62&animation=fadeIn" alt="Ravindu Dinushan Banner" />
-</p>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=059669&height=170&section=header&text=Ravindu%20Dinushan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Enterprise%20Systems%20Architect&descSize=16&descColor=ecfdf5&descAlignY=62" alt="Ravindu Dinushan" />
+</div>
 
 <p align="center">
   <a href="https://ravindudinushan.github.io/My-Portfolio-V2">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=10B981&center=true&vCenter=true&width=760&lines=Software+Engineer+%40+D.J.+Group+of+Companies+(DJ+Trust);Full-Stack+Architect+%E2%80%A2+.NET+8+%7C+Node.js+%7C+NestJS+%7C+React;FinTech+%26+Banking+API+Integrations+(NDB+Bank+PLC);Explainable+AI+(XGBoost+%2F+SHAP)+%26+Offline-First+Flutter+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1000&color=059669&center=true&vCenter=true&width=720&lines=Software+Engineer+%40+D.J.+Group+of+Companies+(DJ+Trust);Full-Stack+Architect+%E2%80%A2+.NET+8+%7C+Node.js+%7C+NestJS+%7C+React;FinTech+%26+Banking+API+Integrations+(NDB+Bank+PLC);Explainable+AI+(XGBoost+%2F+SHAP)+%26+Flutter+Apps" alt="Typing SVG" />
   </a>
 </p>
 
@@ -125,5 +125,5 @@ Software Engineer with **2+ years of hands-on industry experience** delivering s
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:064e3b,100:05070b&height=110&section=footer" alt="Footer Wave" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=059669&height=100&section=footer" alt="Footer Wave" />
 </p>
