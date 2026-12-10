@@ -1,5 +1,6 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=059669&height=170&section=header&text=Ravindu%20Dinushan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Enterprise%20Systems%20Architect&descSize=16&descColor=ecfdf5&descAlignY=62" alt="Ravindu Dinushan" />
+  <h1>Hi, I'm Ravindu Dinushan 👋</h1>
+  <h3><b>Software Engineer &nbsp;•&nbsp; Full-Stack &amp; Enterprise Systems Architect</b></h3>
 </div>
 
 <p align="center">
@@ -121,9 +122,5 @@ Software Engineer with **2+ years of hands-on industry experience** delivering s
 </p>
 
 <p align="center">
-  <sub>Open to collaborating on enterprise software, FinTech integrations, and applied AI projects.</sub>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=059669&height=100&section=footer" alt="Footer Wave" />
+  <sub>Open to collaborating on enterprise software, FinTech integrations, and applied AI projects · Made with care in Sri Lanka 🇱🇰</sub>
 </p>
